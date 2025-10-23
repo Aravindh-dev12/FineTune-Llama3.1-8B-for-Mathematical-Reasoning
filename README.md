@@ -73,13 +73,3 @@ Output: True
 ✅ Higher LoRA rank improves accuracy but increases training time.  
 ✅ Increasing batch size stabilizes training and generalizes better.  
 ✅ 4-bit quantization significantly reduces memory usage.  
-
----
-
-## References  
-- [Meta-Llama-3.1-8B Model](https://huggingface.co/meta-llama/Llama-3.1-8B)  
-- [Dataset: NYU-DL-Teach-Maths-Comp](https://huggingface.co/datasets/ad6398/nyu-dl-teach-maths-comp)  
-- [Fine-Tuned Model Weights](https://tinyurl.com/3vy46a4r)  
-- [Research Report](https://drive.google.com/drive/u/3/folders/1nDHeiA_mb-gD7WlGdi9ktBl8cqS2aa7v)  
-
----
